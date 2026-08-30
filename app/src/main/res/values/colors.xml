@@ -1,0 +1,5 @@
+<resources>
+    <color name="fondo_oscuro">#0A1A2F</color>
+    <color name="texto_alerta">#FFFFFF</color>
+    <color name="acento_nautico">#1E88E5</color>
+</resources>

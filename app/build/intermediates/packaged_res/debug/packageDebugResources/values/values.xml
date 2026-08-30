@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="acento_nautico">#1E88E5</color>
+    <color name="fondo_oscuro">#0A1A2F</color>
+    <color name="texto_alerta">#FFFFFF</color>
+    <string name="app_name">Telemetria Barco RC</string>
+    <string name="mensaje_enlace_perdido">TELEMETRIA PERDIDA [Revisa conexion WiFi]</string>
+    <string name="mensaje_reconectando">Intentando reconectar a Barco_Solo_Para_Expertos ...</string>
+    <style name="Theme.TelemetriaBarcoRc" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/fondo_oscuro</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" ns1:targetApi="p">shortEdges</item>
+    </style>
+</resources>

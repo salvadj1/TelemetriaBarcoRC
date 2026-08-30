@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+color acento_nautico
+color fondo_oscuro
+color texto_alerta
+id layoutEnlacePerdido
+id textoEnlacePerdido
+id textoReconectando
+id webViewTelemetria
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string mensaje_enlace_perdido
+string mensaje_reconectando
+style Theme.TelemetriaBarcoRc

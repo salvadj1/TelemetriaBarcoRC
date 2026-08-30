@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Telemetria Barco RC</string>
+    <string name="mensaje_enlace_perdido">TELEMETRIA PERDIDA [Revisa conexion WiFi]</string>
+    <string name="mensaje_reconectando">Intentando reconectar a Barco_Solo_Para_Expertos ...</string>
+</resources>
